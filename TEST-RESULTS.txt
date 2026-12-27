@@ -1,0 +1,11 @@
+Validation performed locally (no Kick or radio network connections):
+- Node.js v24.24.0, FFmpeg 7.1.6.
+- 5 automated unit tests passed.
+- FFmpeg capability check passed (HTTPS, RTMP, RTMPS, AAC).
+- 16-second local FLV preview succeeded with synthetic silence, three simulated input disconnects, input reconnection, and fallback silence.
+- 384 video packets at 24fps, monotonic timestamps, 2-second keyframe cadence across looping boundary; AAC stereo 48kHz, monotonic audio timestamps.
+- Video decoded successfully at original presentation timestamps.
+- GIF verified 96 frames, endless loop, 640x360.
+- Banner MP4 verified 1280x720 H.264 Main, 24fps, yuv420p.
+
+Not tested: station availability or rights, real Kick ingestion, third-party hosting compatibility, long-duration uptime, host CPU/bandwidth consumption, FFmpeg npm fallback installation.
